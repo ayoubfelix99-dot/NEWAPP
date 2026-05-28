@@ -14,7 +14,7 @@ export const createOrder = async (req: AuthRequest, res: Response) => {
 
   try {
     let totalAmount = 0;
-    const orderItemsData = [];
+    const orderItemsData: any[] = [];
 
     // Use a transaction for consistent state
     await prisma.$transaction(async (tx) => {

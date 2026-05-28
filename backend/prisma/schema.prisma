@@ -65,3 +65,19 @@ model ChatMessage {
 
   sender    User     @relation(fields: [senderId], references: [id])
 }
+
+model Reagent {
+  id                String    @id @default(uuid())
+  name              String
+  supplier          String?
+  catalogNumber     String?
+  productUrl        String?
+  price             Float?
+  stock             Int       @default(0)
+  minStockThreshold Int       @default(0)
+  expirationDate    DateTime?
+  storagePlacement  String?
+  fileAttachments   String?   // JSON or comma separated URLs
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+}
