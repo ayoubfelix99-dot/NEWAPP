@@ -1,0 +1,10 @@
+
+> frontend@1.0.0 dev
+> vite
+
+
+  VITE v8.0.8  ready in 267 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+1:43:52 PM [vite] (client) hmr update /src/index.css, /src/pages/Reagents.tsx

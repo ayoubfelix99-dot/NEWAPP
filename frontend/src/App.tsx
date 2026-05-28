@@ -3,6 +3,7 @@ import Home from './pages/Home';
 import Products from './pages/Products';
 import Checkout from './pages/Checkout';
 import Admin from './pages/Admin';
+import Reagents from './pages/Reagents';
 import Chat from './components/Chat';
 import { ShoppingCartIcon, UserIcon } from '@heroicons/react/24/outline';
 
@@ -18,6 +19,7 @@ const App = () => {
               </div>
               <nav className="hidden md:flex space-x-8">
                 <Link to="/products" className="text-gray-900 hover:text-gray-600 px-3 py-2 text-sm font-medium tracking-widest uppercase">Shop</Link>
+                <Link to="/reagents" className="text-gray-900 hover:text-gray-600 px-3 py-2 text-sm font-medium tracking-widest uppercase">Lab Tracker</Link>
               </nav>
               <div className="flex items-center space-x-4">
                 <Link to="/admin" className="text-gray-400 hover:text-gray-500">
@@ -37,6 +39,7 @@ const App = () => {
             <Route path="/products" element={<Products />} />
             <Route path="/checkout" element={<Checkout />} />
             <Route path="/admin" element={<Admin />} />
+            <Route path="/reagents" element={<Reagents />} />
           </Routes>
         </main>
 
